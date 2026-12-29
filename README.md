@@ -1,0 +1,39 @@
+# 💻 LeetCode Solutions
+
+A curated collection of my Data Structures & Algorithms (DSA) solutions on LeetCode, automatically synced via **LeetHub-3.0**.
+
+![GitHub last commit](https://img.shields.io/github/last-commit/shiv00sta/Leetcode-Solutions?style=flat-square)
+![GitHub repo size](https://img.shields.io/github/repo-size/shiv00sta/Leetcode-Solutions?style=flat-square)
+
+---
+
+## 🛠️ Languages Used
+- **Java** (Primary)
+- **Python**
+
+---
+
+## 📂 Repository Structure
+Each problem is organized in its own folder containing:
+- The accepted solution file (`.java` / `.py`)
+- Runtime and memory usage metrics in the commit message
+
+*(Auto-maintained by LeetHub-3.0)*
+
+---
+
+## 🚀 Featured Solutions
+| # | Problem | Solution |
+| :---: | :--- | :---: |
+| 0086 | Partition List | Java |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Java |
+
+---
+
+## 🤝 Connect With Me
+- **GitHub:** [@shiv00sta](https://github.com/shiv00sta)
+- **Portfolio:** [shivanshportfolio-phi.vercel.app](https://shivanshportfolio-phi.vercel.app/)
+
+---
+
+> *"Consistency beats intensity. One problem at a time."*
