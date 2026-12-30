@@ -37,3 +37,23 @@ Each problem is organized in its own folder containing:
 ---
 
 > *"Consistency beats intensity. One problem at a time."*
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+<!---LeetCode Topics End-->
