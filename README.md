@@ -56,4 +56,8 @@ Each problem is organized in its own folder containing:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
