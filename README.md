@@ -70,4 +70,20 @@ Each problem is organized in its own folder containing:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/0278-first-bad-version/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/0100-same-tree/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/0100-same-tree/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/0100-same-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/shiv00sta/Leetcode-Solutions/tree/main/0100-same-tree/) | Easy |
 <!---LeetCode Topics End-->
